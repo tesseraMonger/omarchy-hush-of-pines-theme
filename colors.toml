@@ -1,0 +1,37 @@
+# Hush of Pines — a quiet winter road, pale mist and blue-shadowed snow.
+# Palette: Color Hunt's most-liked light palette (47,190 likes).
+# Original four: #f9f7f7 #dbe2ef #3f72af #112d4e  (blush-white / powder blue / denim / navy)
+# Order: background (lightest) -> foreground (darkest), accent = readable mid tone.
+
+mode = "light"
+
+accent = "#3f72af"
+selection = "#d9e0eb"
+muted = "#7c8a9c"
+
+background = "#f9f7f7"
+dark_background = "#e9e9eb"
+darker_background = "#d9dbdf"
+lighter_background = "#f0eff0"
+
+foreground = "#112d4e"
+dark_foreground = "#63748a"
+light_foreground = "#415671"
+bright_foreground = "#112d4e"
+
+red = "#b84242"
+yellow = "#78692b"
+green = "#2b783b"
+cyan = "#2b7378"
+blue = "#3f72af"
+magenta = "#ac3e9a"
+orange = "#8e5e33"
+brown = "#965936"
+
+bright_red = "#e03e3e"
+bright_yellow = "#8a7314"
+bright_green = "#1d8b34"
+bright_cyan = "#1a8289"
+bright_blue = "#3779c8"
+bright_magenta = "#d72dbb"
+icon_mark = "#3f72af"
