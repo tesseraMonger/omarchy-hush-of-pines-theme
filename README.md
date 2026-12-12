@@ -1,42 +1,35 @@
 # Hush of Pines
 
-A light Omarchy theme: a quiet winter road, pale mist and blue-shadowed snow.
+A light winter-forest theme for [Omarchy](https://omarchy.org): pale mist, snow, and deep navy text.
 
-![Theme preview](docs/preview.png)
+![Hush of Pines preview](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/tesseraMonger/omarchy-hush-of-pines-theme.git
+omarchy theme install https://github.com/tesseraMonger/omarchy-hush-of-pines-theme
 ```
-
-The repository name is chosen so Omarchy registers the theme as `hush-of-pines`.
 
 ## Palette
 
-Based on Color Hunt's most-liked light palette, **Forest Fog** (47,190 likes):
-
 | Role | Color |
 |---|---|
-| `background` | `#f9f7f7` |
-| soft powder blue | `#dbe2ef` |
-| `accent` | `#3f72af` |
-| `foreground` | `#112d4e` |
-
-Text on background: 11.8:1. Accent on background: 4.2:1. The remaining keys in
-`colors.toml` are derived shades, with ANSI and dimmed text adjusted to the
-contrast required by `omarchy agent look theme`.
+| `background` | `#F9F7F7` |
+| `foreground` | `#112D4E` |
+| `accent` | `#3F72AF` |
+| `selection` | `#DBE2EF` |
+| `muted` | `#DBE2EF` |
 
 ## Wallpapers
 
-The first photo is the default.
+- `1-forest-canopy.webp` — pine canopy looking up into a pale winter sky (default)
+- `2-grey-winter.webp` — quiet winter road in grey mist
+- `3-frozen.webp` — frozen lakeside pines
+- `4-pine-road.webp` — snow-covered pine road
+- `5-forest-mist.webp` — forest fading into mist
+- `6-warm-mountains.webp` — warm light over snowy mountains
 
-| # | File | Source |
-|---:|---|---|
-| 1 | `1-grey-winter.jpg` | Michael Hacker — `michael-hacker-OM5Zy3_7pGU-unsplash` |
-| 2 | `2-frozen.jpg` | Nathan Queloz — `nathan-queloz---e3kJUMSZw-unsplash` |
-| 3 | `3-pine-road.jpg` | Clay Banks — `clay-banks-cHNN5TA7wHA-unsplash` |
-| 4 | `4-forest-mist.jpg` | Natur_wunderland — `natur-wunderland-yQTQgXeYAac-unsplash` |
-| 5 | `5-warm-mountains.jpg` | Jack Anstey — `jack-anstey-zS4lUqLEiNA-unsplash` |
+## Notes
 
-Photos from Unsplash. Theme check: `omarchy agent look theme` → `problems: none`.
+- Wallpapers are from Unsplash (including Adrian Infernus) and resized for the theme.
+- Palette checked with `omarchy theme check`.
